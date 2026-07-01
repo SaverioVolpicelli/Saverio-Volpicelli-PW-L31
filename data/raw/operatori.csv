@@ -1,0 +1,341 @@
+operatore_id,zona,tipo_attivita
+O001,Nord-Ovest,Assistenza cliente
+O002,Centro,Controllo qualita
+O003,Centro,Intervento operativo
+O004,Nord-Est,Assistenza cliente
+O005,Isole,Assistenza cliente
+O006,Sud,Coordinamento
+O007,Nord-Ovest,Intervento operativo
+O008,Isole,Coordinamento
+O009,Sud,Intervento operativo
+O010,Centro,Assistenza cliente
+O011,Nord-Est,Coordinamento
+O012,Sud,Assistenza cliente
+O013,Nord-Est,Intervento operativo
+O014,Nord-Ovest,Assistenza cliente
+O015,Sud,Intervento operativo
+O016,Nord-Est,Intervento operativo
+O017,Isole,Assistenza cliente
+O018,Centro,Intervento operativo
+O019,Nord-Ovest,Intervento operativo
+O020,Nord-Est,Assistenza cliente
+O021,Sud,Intervento operativo
+O022,Sud,Coordinamento
+O023,Sud,Controllo qualita
+O024,Nord-Est,Intervento operativo
+O025,Nord-Est,Intervento operativo
+O026,Nord-Ovest,Intervento operativo
+O027,Nord-Est,Intervento operativo
+O028,Centro,Intervento operativo
+O029,Nord-Ovest,Intervento operativo
+O030,Sud,Intervento operativo
+O031,Sud,Coordinamento
+O032,Nord-Est,Assistenza cliente
+O033,Sud,Intervento operativo
+O034,Nord-Ovest,Intervento operativo
+O035,Isole,Assistenza cliente
+O036,Nord-Est,Coordinamento
+O037,Nord-Ovest,Intervento operativo
+O038,Nord-Ovest,Assistenza cliente
+O039,Centro,Intervento operativo
+O040,Sud,Intervento operativo
+O041,Centro,Assistenza cliente
+O042,Centro,Assistenza cliente
+O043,Nord-Est,Intervento operativo
+O044,Nord-Est,Assistenza cliente
+O045,Nord-Ovest,Assistenza cliente
+O046,Centro,Intervento operativo
+O047,Isole,Assistenza cliente
+O048,Sud,Assistenza cliente
+O049,Nord-Ovest,Coordinamento
+O050,Nord-Ovest,Intervento operativo
+O051,Nord-Est,Assistenza cliente
+O052,Nord-Est,Intervento operativo
+O053,Nord-Ovest,Assistenza cliente
+O054,Nord-Ovest,Assistenza cliente
+O055,Sud,Intervento operativo
+O056,Nord-Est,Intervento operativo
+O057,Centro,Coordinamento
+O058,Centro,Controllo qualita
+O059,Nord-Est,Intervento operativo
+O060,Nord-Ovest,Assistenza cliente
+O061,Isole,Intervento operativo
+O062,Nord-Ovest,Coordinamento
+O063,Sud,Intervento operativo
+O064,Nord-Est,Intervento operativo
+O065,Sud,Intervento operativo
+O066,Nord-Ovest,Assistenza cliente
+O067,Nord-Est,Coordinamento
+O068,Nord-Ovest,Assistenza cliente
+O069,Nord-Ovest,Coordinamento
+O070,Nord-Est,Intervento operativo
+O071,Nord-Est,Controllo qualita
+O072,Nord-Est,Intervento operativo
+O073,Centro,Intervento operativo
+O074,Sud,Intervento operativo
+O075,Nord-Ovest,Intervento operativo
+O076,Nord-Est,Controllo qualita
+O077,Nord-Ovest,Intervento operativo
+O078,Nord-Ovest,Intervento operativo
+O079,Nord-Est,Intervento operativo
+O080,Centro,Intervento operativo
+O081,Nord-Est,Intervento operativo
+O082,Centro,Controllo qualita
+O083,Centro,Intervento operativo
+O084,Centro,Coordinamento
+O085,Nord-Ovest,Assistenza cliente
+O086,Nord-Est,Assistenza cliente
+O087,Sud,Intervento operativo
+O088,Nord-Ovest,Coordinamento
+O089,Centro,Intervento operativo
+O090,Nord-Ovest,Intervento operativo
+O091,Centro,Intervento operativo
+O092,Isole,Intervento operativo
+O093,Nord-Ovest,Intervento operativo
+O094,Nord-Est,Intervento operativo
+O095,Nord-Ovest,Intervento operativo
+O096,Nord-Est,Intervento operativo
+O097,Nord-Ovest,Controllo qualita
+O098,Nord-Ovest,Intervento operativo
+O099,Centro,Controllo qualita
+O100,Nord-Ovest,Coordinamento
+O101,Centro,Intervento operativo
+O102,Centro,Assistenza cliente
+O103,Isole,Intervento operativo
+O104,Nord-Ovest,Intervento operativo
+O105,Nord-Ovest,Assistenza cliente
+O106,Isole,Coordinamento
+O107,Isole,Controllo qualita
+O108,Centro,Assistenza cliente
+O109,Centro,Intervento operativo
+O110,Nord-Est,Intervento operativo
+O111,Centro,Assistenza cliente
+O112,Nord-Ovest,Intervento operativo
+O113,Nord-Ovest,Controllo qualita
+O114,Sud,Intervento operativo
+O115,Nord-Est,Intervento operativo
+O116,Centro,Intervento operativo
+O117,Isole,Intervento operativo
+O118,Sud,Intervento operativo
+O119,Nord-Est,Assistenza cliente
+O120,Nord-Est,Intervento operativo
+O121,Nord-Est,Assistenza cliente
+O122,Nord-Ovest,Intervento operativo
+O123,Nord-Ovest,Intervento operativo
+O124,Centro,Intervento operativo
+O125,Sud,Assistenza cliente
+O126,Centro,Coordinamento
+O127,Nord-Ovest,Assistenza cliente
+O128,Sud,Coordinamento
+O129,Centro,Intervento operativo
+O130,Nord-Ovest,Controllo qualita
+O131,Nord-Ovest,Controllo qualita
+O132,Centro,Intervento operativo
+O133,Nord-Ovest,Intervento operativo
+O134,Isole,Intervento operativo
+O135,Centro,Assistenza cliente
+O136,Nord-Ovest,Assistenza cliente
+O137,Centro,Assistenza cliente
+O138,Nord-Ovest,Assistenza cliente
+O139,Sud,Intervento operativo
+O140,Isole,Intervento operativo
+O141,Sud,Intervento operativo
+O142,Isole,Coordinamento
+O143,Nord-Ovest,Intervento operativo
+O144,Centro,Assistenza cliente
+O145,Nord-Ovest,Coordinamento
+O146,Centro,Assistenza cliente
+O147,Nord-Est,Intervento operativo
+O148,Sud,Intervento operativo
+O149,Nord-Est,Assistenza cliente
+O150,Nord-Ovest,Intervento operativo
+O151,Nord-Est,Intervento operativo
+O152,Nord-Ovest,Coordinamento
+O153,Nord-Est,Controllo qualita
+O154,Nord-Est,Intervento operativo
+O155,Sud,Assistenza cliente
+O156,Nord-Ovest,Intervento operativo
+O157,Nord-Ovest,Intervento operativo
+O158,Nord-Ovest,Intervento operativo
+O159,Isole,Coordinamento
+O160,Nord-Est,Controllo qualita
+O161,Sud,Coordinamento
+O162,Isole,Assistenza cliente
+O163,Nord-Ovest,Intervento operativo
+O164,Isole,Intervento operativo
+O165,Sud,Intervento operativo
+O166,Nord-Ovest,Intervento operativo
+O167,Nord-Est,Intervento operativo
+O168,Centro,Intervento operativo
+O169,Nord-Est,Assistenza cliente
+O170,Sud,Assistenza cliente
+O171,Nord-Est,Intervento operativo
+O172,Nord-Ovest,Intervento operativo
+O173,Nord-Ovest,Intervento operativo
+O174,Nord-Est,Intervento operativo
+O175,Nord-Ovest,Assistenza cliente
+O176,Nord-Est,Intervento operativo
+O177,Nord-Est,Intervento operativo
+O178,Centro,Coordinamento
+O179,Centro,Assistenza cliente
+O180,Nord-Ovest,Intervento operativo
+O181,Nord-Est,Controllo qualita
+O182,Centro,Intervento operativo
+O183,Nord-Ovest,Assistenza cliente
+O184,Nord-Est,Intervento operativo
+O185,Nord-Ovest,Assistenza cliente
+O186,Sud,Assistenza cliente
+O187,Nord-Ovest,Coordinamento
+O188,Nord-Ovest,Controllo qualita
+O189,Nord-Est,Intervento operativo
+O190,Centro,Coordinamento
+O191,Centro,Assistenza cliente
+O192,Centro,Intervento operativo
+O193,Centro,Intervento operativo
+O194,Nord-Ovest,Intervento operativo
+O195,Nord-Ovest,Intervento operativo
+O196,Nord-Est,Coordinamento
+O197,Sud,Assistenza cliente
+O198,Centro,Intervento operativo
+O199,Centro,Controllo qualita
+O200,Centro,Intervento operativo
+O201,Nord-Ovest,Intervento operativo
+O202,Centro,Assistenza cliente
+O203,Sud,Intervento operativo
+O204,Sud,Intervento operativo
+O205,Centro,Assistenza cliente
+O206,Nord-Ovest,Intervento operativo
+O207,Nord-Est,Intervento operativo
+O208,Nord-Ovest,Assistenza cliente
+O209,Centro,Intervento operativo
+O210,Sud,Assistenza cliente
+O211,Centro,Assistenza cliente
+O212,Centro,Controllo qualita
+O213,Nord-Est,Intervento operativo
+O214,Isole,Intervento operativo
+O215,Centro,Assistenza cliente
+O216,Centro,Coordinamento
+O217,Centro,Coordinamento
+O218,Nord-Ovest,Intervento operativo
+O219,Isole,Intervento operativo
+O220,Nord-Est,Controllo qualita
+O221,Isole,Coordinamento
+O222,Centro,Assistenza cliente
+O223,Nord-Est,Intervento operativo
+O224,Centro,Controllo qualita
+O225,Centro,Intervento operativo
+O226,Centro,Assistenza cliente
+O227,Sud,Intervento operativo
+O228,Nord-Est,Coordinamento
+O229,Nord-Ovest,Intervento operativo
+O230,Isole,Intervento operativo
+O231,Isole,Assistenza cliente
+O232,Sud,Intervento operativo
+O233,Sud,Intervento operativo
+O234,Centro,Intervento operativo
+O235,Nord-Ovest,Assistenza cliente
+O236,Nord-Ovest,Intervento operativo
+O237,Sud,Intervento operativo
+O238,Nord-Ovest,Intervento operativo
+O239,Nord-Est,Intervento operativo
+O240,Centro,Intervento operativo
+O241,Isole,Controllo qualita
+O242,Nord-Ovest,Assistenza cliente
+O243,Sud,Intervento operativo
+O244,Centro,Coordinamento
+O245,Nord-Est,Intervento operativo
+O246,Nord-Ovest,Coordinamento
+O247,Centro,Intervento operativo
+O248,Centro,Coordinamento
+O249,Nord-Ovest,Controllo qualita
+O250,Nord-Est,Coordinamento
+O251,Isole,Intervento operativo
+O252,Sud,Coordinamento
+O253,Nord-Ovest,Assistenza cliente
+O254,Sud,Intervento operativo
+O255,Nord-Ovest,Intervento operativo
+O256,Centro,Controllo qualita
+O257,Nord-Est,Intervento operativo
+O258,Centro,Assistenza cliente
+O259,Sud,Intervento operativo
+O260,Centro,Intervento operativo
+O261,Sud,Intervento operativo
+O262,Centro,Assistenza cliente
+O263,Centro,Intervento operativo
+O264,Nord-Est,Intervento operativo
+O265,Centro,Intervento operativo
+O266,Centro,Assistenza cliente
+O267,Nord-Est,Intervento operativo
+O268,Nord-Est,Intervento operativo
+O269,Nord-Ovest,Controllo qualita
+O270,Nord-Est,Controllo qualita
+O271,Nord-Ovest,Intervento operativo
+O272,Nord-Est,Intervento operativo
+O273,Nord-Est,Assistenza cliente
+O274,Centro,Intervento operativo
+O275,Nord-Est,Intervento operativo
+O276,Centro,Intervento operativo
+O277,Nord-Ovest,Assistenza cliente
+O278,Isole,Coordinamento
+O279,Sud,Assistenza cliente
+O280,Centro,Controllo qualita
+O281,Nord-Est,Intervento operativo
+O282,Isole,Intervento operativo
+O283,Nord-Est,Controllo qualita
+O284,Nord-Est,Assistenza cliente
+O285,Sud,Coordinamento
+O286,Sud,Coordinamento
+O287,Sud,Assistenza cliente
+O288,Centro,Coordinamento
+O289,Centro,Assistenza cliente
+O290,Nord-Est,Controllo qualita
+O291,Nord-Ovest,Coordinamento
+O292,Sud,Intervento operativo
+O293,Centro,Intervento operativo
+O294,Sud,Intervento operativo
+O295,Centro,Assistenza cliente
+O296,Nord-Est,Coordinamento
+O297,Nord-Est,Intervento operativo
+O298,Nord-Ovest,Intervento operativo
+O299,Centro,Assistenza cliente
+O300,Centro,Intervento operativo
+O301,Nord-Ovest,Intervento operativo
+O302,Nord-Ovest,Intervento operativo
+O303,Nord-Ovest,Intervento operativo
+O304,Centro,Assistenza cliente
+O305,Nord-Ovest,Coordinamento
+O306,Isole,Intervento operativo
+O307,Nord-Est,Intervento operativo
+O308,Nord-Ovest,Assistenza cliente
+O309,Centro,Controllo qualita
+O310,Nord-Est,Coordinamento
+O311,Nord-Est,Controllo qualita
+O312,Nord-Est,Intervento operativo
+O313,Isole,Coordinamento
+O314,Nord-Ovest,Coordinamento
+O315,Nord-Ovest,Controllo qualita
+O316,Nord-Est,Intervento operativo
+O317,Isole,Coordinamento
+O318,Sud,Controllo qualita
+O319,Nord-Est,Assistenza cliente
+O320,Nord-Est,Intervento operativo
+O321,Nord-Ovest,Intervento operativo
+O322,Nord-Ovest,Intervento operativo
+O323,Sud,Coordinamento
+O324,Nord-Ovest,Assistenza cliente
+O325,Centro,Controllo qualita
+O326,Sud,Intervento operativo
+O327,Nord-Ovest,Assistenza cliente
+O328,Nord-Est,Assistenza cliente
+O329,Sud,Intervento operativo
+O330,Nord-Ovest,Intervento operativo
+O331,Centro,Coordinamento
+O332,Sud,Intervento operativo
+O333,Isole,Intervento operativo
+O334,Sud,Assistenza cliente
+O335,Centro,Coordinamento
+O336,Sud,Intervento operativo
+O337,Sud,Controllo qualita
+O338,Centro,Intervento operativo
+O339,Nord-Ovest,Assistenza cliente
+O340,Centro,Assistenza cliente

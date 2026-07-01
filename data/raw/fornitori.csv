@@ -1,0 +1,321 @@
+fornitore_id,nome,categoria_servizio,zona
+F001,Partner Pulizie 001,Pulizie,Nord-Est
+F002,Partner Manutenzione 002,Manutenzione,Sud
+F003,Partner Pulizie 003,Pulizie,Nord-Ovest
+F004,Partner Manutenzione 004,Manutenzione,Sud
+F005,Partner Assistenza informatica 005,Assistenza informatica,Sud
+F006,Partner Pulizie 006,Pulizie,Nord-Ovest
+F007,Partner Pulizie 007,Pulizie,Nord-Ovest
+F008,Partner Manutenzione 008,Manutenzione,Nord-Ovest
+F009,Partner Pulizie 009,Pulizie,Sud
+F010,Partner Assistenza informatica 010,Assistenza informatica,Sud
+F011,Partner Logistica 011,Logistica,Nord-Est
+F012,Partner Assistenza informatica 012,Assistenza informatica,Nord-Est
+F013,Partner Manutenzione 013,Manutenzione,Nord-Ovest
+F014,Partner Assistenza informatica 014,Assistenza informatica,Nord-Est
+F015,Partner Assistenza informatica 015,Assistenza informatica,Sud
+F016,Partner Benessere 016,Benessere,Centro
+F017,Partner Pulizie 017,Pulizie,Nord-Ovest
+F018,Partner Tutoring 018,Tutoring,Sud
+F019,Partner Assistenza informatica 019,Assistenza informatica,Nord-Ovest
+F020,Partner Benessere 020,Benessere,Sud
+F021,Partner Assistenza informatica 021,Assistenza informatica,Sud
+F022,Partner Pulizie 022,Pulizie,Centro
+F023,Partner Assistenza informatica 023,Assistenza informatica,Nord-Ovest
+F024,Partner Logistica 024,Logistica,Nord-Est
+F025,Partner Benessere 025,Benessere,Isole
+F026,Partner Assistenza informatica 026,Assistenza informatica,Nord-Est
+F027,Partner Manutenzione 027,Manutenzione,Nord-Ovest
+F028,Partner Pulizie 028,Pulizie,Nord-Est
+F029,Partner Assistenza informatica 029,Assistenza informatica,Centro
+F030,Partner Manutenzione 030,Manutenzione,Sud
+F031,Partner Pulizie 031,Pulizie,Nord-Ovest
+F032,Partner Manutenzione 032,Manutenzione,Nord-Ovest
+F033,Partner Benessere 033,Benessere,Sud
+F034,Partner Benessere 034,Benessere,Nord-Ovest
+F035,Partner Logistica 035,Logistica,Nord-Est
+F036,Partner Pulizie 036,Pulizie,Centro
+F037,Partner Tutoring 037,Tutoring,Nord-Est
+F038,Partner Assistenza informatica 038,Assistenza informatica,Nord-Ovest
+F039,Partner Manutenzione 039,Manutenzione,Nord-Ovest
+F040,Partner Manutenzione 040,Manutenzione,Sud
+F041,Partner Assistenza informatica 041,Assistenza informatica,Nord-Ovest
+F042,Partner Tutoring 042,Tutoring,Sud
+F043,Partner Tutoring 043,Tutoring,Nord-Est
+F044,Partner Pulizie 044,Pulizie,Nord-Est
+F045,Partner Pulizie 045,Pulizie,Sud
+F046,Partner Pulizie 046,Pulizie,Isole
+F047,Partner Tutoring 047,Tutoring,Nord-Ovest
+F048,Partner Logistica 048,Logistica,Nord-Est
+F049,Partner Tutoring 049,Tutoring,Nord-Est
+F050,Partner Assistenza informatica 050,Assistenza informatica,Nord-Est
+F051,Partner Assistenza informatica 051,Assistenza informatica,Nord-Ovest
+F052,Partner Pulizie 052,Pulizie,Centro
+F053,Partner Benessere 053,Benessere,Nord-Ovest
+F054,Partner Pulizie 054,Pulizie,Sud
+F055,Partner Logistica 055,Logistica,Nord-Est
+F056,Partner Benessere 056,Benessere,Nord-Ovest
+F057,Partner Pulizie 057,Pulizie,Centro
+F058,Partner Benessere 058,Benessere,Centro
+F059,Partner Tutoring 059,Tutoring,Sud
+F060,Partner Assistenza informatica 060,Assistenza informatica,Nord-Est
+F061,Partner Manutenzione 061,Manutenzione,Sud
+F062,Partner Manutenzione 062,Manutenzione,Isole
+F063,Partner Logistica 063,Logistica,Isole
+F064,Partner Pulizie 064,Pulizie,Nord-Est
+F065,Partner Logistica 065,Logistica,Nord-Est
+F066,Partner Manutenzione 066,Manutenzione,Nord-Est
+F067,Partner Logistica 067,Logistica,Nord-Est
+F068,Partner Logistica 068,Logistica,Sud
+F069,Partner Tutoring 069,Tutoring,Nord-Ovest
+F070,Partner Logistica 070,Logistica,Nord-Ovest
+F071,Partner Logistica 071,Logistica,Nord-Est
+F072,Partner Pulizie 072,Pulizie,Sud
+F073,Partner Pulizie 073,Pulizie,Sud
+F074,Partner Pulizie 074,Pulizie,Nord-Ovest
+F075,Partner Logistica 075,Logistica,Isole
+F076,Partner Pulizie 076,Pulizie,Sud
+F077,Partner Manutenzione 077,Manutenzione,Centro
+F078,Partner Manutenzione 078,Manutenzione,Nord-Ovest
+F079,Partner Manutenzione 079,Manutenzione,Centro
+F080,Partner Assistenza informatica 080,Assistenza informatica,Isole
+F081,Partner Tutoring 081,Tutoring,Sud
+F082,Partner Assistenza informatica 082,Assistenza informatica,Centro
+F083,Partner Tutoring 083,Tutoring,Nord-Ovest
+F084,Partner Tutoring 084,Tutoring,Nord-Est
+F085,Partner Pulizie 085,Pulizie,Nord-Ovest
+F086,Partner Logistica 086,Logistica,Sud
+F087,Partner Tutoring 087,Tutoring,Nord-Ovest
+F088,Partner Pulizie 088,Pulizie,Nord-Est
+F089,Partner Pulizie 089,Pulizie,Nord-Est
+F090,Partner Pulizie 090,Pulizie,Nord-Est
+F091,Partner Manutenzione 091,Manutenzione,Nord-Ovest
+F092,Partner Manutenzione 092,Manutenzione,Centro
+F093,Partner Pulizie 093,Pulizie,Nord-Ovest
+F094,Partner Tutoring 094,Tutoring,Nord-Est
+F095,Partner Tutoring 095,Tutoring,Nord-Est
+F096,Partner Assistenza informatica 096,Assistenza informatica,Nord-Ovest
+F097,Partner Tutoring 097,Tutoring,Nord-Est
+F098,Partner Tutoring 098,Tutoring,Sud
+F099,Partner Assistenza informatica 099,Assistenza informatica,Nord-Est
+F100,Partner Assistenza informatica 100,Assistenza informatica,Nord-Ovest
+F101,Partner Logistica 101,Logistica,Isole
+F102,Partner Manutenzione 102,Manutenzione,Isole
+F103,Partner Tutoring 103,Tutoring,Nord-Est
+F104,Partner Manutenzione 104,Manutenzione,Isole
+F105,Partner Logistica 105,Logistica,Nord-Ovest
+F106,Partner Manutenzione 106,Manutenzione,Nord-Est
+F107,Partner Manutenzione 107,Manutenzione,Centro
+F108,Partner Pulizie 108,Pulizie,Sud
+F109,Partner Manutenzione 109,Manutenzione,Nord-Ovest
+F110,Partner Logistica 110,Logistica,Sud
+F111,Partner Logistica 111,Logistica,Sud
+F112,Partner Benessere 112,Benessere,Sud
+F113,Partner Logistica 113,Logistica,Sud
+F114,Partner Pulizie 114,Pulizie,Sud
+F115,Partner Pulizie 115,Pulizie,Nord-Ovest
+F116,Partner Manutenzione 116,Manutenzione,Sud
+F117,Partner Benessere 117,Benessere,Centro
+F118,Partner Pulizie 118,Pulizie,Nord-Ovest
+F119,Partner Tutoring 119,Tutoring,Nord-Ovest
+F120,Partner Benessere 120,Benessere,Nord-Ovest
+F121,Partner Manutenzione 121,Manutenzione,Nord-Ovest
+F122,Partner Logistica 122,Logistica,Nord-Est
+F123,Partner Manutenzione 123,Manutenzione,Nord-Ovest
+F124,Partner Benessere 124,Benessere,Sud
+F125,Partner Manutenzione 125,Manutenzione,Centro
+F126,Partner Manutenzione 126,Manutenzione,Nord-Ovest
+F127,Partner Logistica 127,Logistica,Isole
+F128,Partner Logistica 128,Logistica,Nord-Est
+F129,Partner Logistica 129,Logistica,Sud
+F130,Partner Assistenza informatica 130,Assistenza informatica,Nord-Ovest
+F131,Partner Benessere 131,Benessere,Nord-Ovest
+F132,Partner Tutoring 132,Tutoring,Centro
+F133,Partner Manutenzione 133,Manutenzione,Sud
+F134,Partner Assistenza informatica 134,Assistenza informatica,Nord-Ovest
+F135,Partner Manutenzione 135,Manutenzione,Nord-Ovest
+F136,Partner Pulizie 136,Pulizie,Nord-Est
+F137,Partner Benessere 137,Benessere,Nord-Ovest
+F138,Partner Manutenzione 138,Manutenzione,Centro
+F139,Partner Manutenzione 139,Manutenzione,Centro
+F140,Partner Assistenza informatica 140,Assistenza informatica,Centro
+F141,Partner Logistica 141,Logistica,Nord-Est
+F142,Partner Tutoring 142,Tutoring,Centro
+F143,Partner Tutoring 143,Tutoring,Nord-Est
+F144,Partner Tutoring 144,Tutoring,Centro
+F145,Partner Pulizie 145,Pulizie,Nord-Ovest
+F146,Partner Pulizie 146,Pulizie,Isole
+F147,Partner Pulizie 147,Pulizie,Nord-Ovest
+F148,Partner Assistenza informatica 148,Assistenza informatica,Nord-Est
+F149,Partner Manutenzione 149,Manutenzione,Isole
+F150,Partner Tutoring 150,Tutoring,Centro
+F151,Partner Assistenza informatica 151,Assistenza informatica,Centro
+F152,Partner Logistica 152,Logistica,Centro
+F153,Partner Benessere 153,Benessere,Centro
+F154,Partner Logistica 154,Logistica,Nord-Ovest
+F155,Partner Tutoring 155,Tutoring,Nord-Ovest
+F156,Partner Assistenza informatica 156,Assistenza informatica,Nord-Ovest
+F157,Partner Manutenzione 157,Manutenzione,Isole
+F158,Partner Manutenzione 158,Manutenzione,Sud
+F159,Partner Tutoring 159,Tutoring,Nord-Ovest
+F160,Partner Manutenzione 160,Manutenzione,Isole
+F161,Partner Logistica 161,Logistica,Sud
+F162,Partner Pulizie 162,Pulizie,Nord-Ovest
+F163,Partner Tutoring 163,Tutoring,Isole
+F164,Partner Pulizie 164,Pulizie,Nord-Est
+F165,Partner Logistica 165,Logistica,Sud
+F166,Partner Pulizie 166,Pulizie,Sud
+F167,Partner Assistenza informatica 167,Assistenza informatica,Centro
+F168,Partner Benessere 168,Benessere,Nord-Ovest
+F169,Partner Benessere 169,Benessere,Sud
+F170,Partner Assistenza informatica 170,Assistenza informatica,Nord-Ovest
+F171,Partner Logistica 171,Logistica,Isole
+F172,Partner Assistenza informatica 172,Assistenza informatica,Sud
+F173,Partner Pulizie 173,Pulizie,Sud
+F174,Partner Pulizie 174,Pulizie,Nord-Est
+F175,Partner Benessere 175,Benessere,Centro
+F176,Partner Pulizie 176,Pulizie,Nord-Ovest
+F177,Partner Pulizie 177,Pulizie,Nord-Est
+F178,Partner Pulizie 178,Pulizie,Nord-Ovest
+F179,Partner Assistenza informatica 179,Assistenza informatica,Nord-Est
+F180,Partner Assistenza informatica 180,Assistenza informatica,Nord-Est
+F181,Partner Pulizie 181,Pulizie,Centro
+F182,Partner Tutoring 182,Tutoring,Sud
+F183,Partner Tutoring 183,Tutoring,Nord-Est
+F184,Partner Tutoring 184,Tutoring,Nord-Ovest
+F185,Partner Logistica 185,Logistica,Sud
+F186,Partner Manutenzione 186,Manutenzione,Nord-Ovest
+F187,Partner Tutoring 187,Tutoring,Nord-Est
+F188,Partner Logistica 188,Logistica,Nord-Est
+F189,Partner Pulizie 189,Pulizie,Nord-Ovest
+F190,Partner Tutoring 190,Tutoring,Centro
+F191,Partner Tutoring 191,Tutoring,Nord-Est
+F192,Partner Assistenza informatica 192,Assistenza informatica,Nord-Est
+F193,Partner Assistenza informatica 193,Assistenza informatica,Nord-Est
+F194,Partner Benessere 194,Benessere,Nord-Ovest
+F195,Partner Tutoring 195,Tutoring,Sud
+F196,Partner Assistenza informatica 196,Assistenza informatica,Sud
+F197,Partner Manutenzione 197,Manutenzione,Sud
+F198,Partner Manutenzione 198,Manutenzione,Sud
+F199,Partner Manutenzione 199,Manutenzione,Centro
+F200,Partner Manutenzione 200,Manutenzione,Nord-Est
+F201,Partner Manutenzione 201,Manutenzione,Isole
+F202,Partner Tutoring 202,Tutoring,Nord-Est
+F203,Partner Pulizie 203,Pulizie,Nord-Ovest
+F204,Partner Manutenzione 204,Manutenzione,Sud
+F205,Partner Manutenzione 205,Manutenzione,Nord-Ovest
+F206,Partner Pulizie 206,Pulizie,Isole
+F207,Partner Assistenza informatica 207,Assistenza informatica,Centro
+F208,Partner Manutenzione 208,Manutenzione,Sud
+F209,Partner Logistica 209,Logistica,Nord-Est
+F210,Partner Logistica 210,Logistica,Nord-Ovest
+F211,Partner Manutenzione 211,Manutenzione,Nord-Est
+F212,Partner Pulizie 212,Pulizie,Centro
+F213,Partner Pulizie 213,Pulizie,Nord-Est
+F214,Partner Benessere 214,Benessere,Nord-Est
+F215,Partner Assistenza informatica 215,Assistenza informatica,Nord-Ovest
+F216,Partner Manutenzione 216,Manutenzione,Nord-Ovest
+F217,Partner Manutenzione 217,Manutenzione,Centro
+F218,Partner Benessere 218,Benessere,Centro
+F219,Partner Tutoring 219,Tutoring,Centro
+F220,Partner Tutoring 220,Tutoring,Centro
+F221,Partner Tutoring 221,Tutoring,Nord-Ovest
+F222,Partner Manutenzione 222,Manutenzione,Sud
+F223,Partner Logistica 223,Logistica,Nord-Est
+F224,Partner Pulizie 224,Pulizie,Nord-Ovest
+F225,Partner Tutoring 225,Tutoring,Nord-Ovest
+F226,Partner Benessere 226,Benessere,Isole
+F227,Partner Pulizie 227,Pulizie,Centro
+F228,Partner Manutenzione 228,Manutenzione,Nord-Est
+F229,Partner Pulizie 229,Pulizie,Nord-Est
+F230,Partner Manutenzione 230,Manutenzione,Isole
+F231,Partner Assistenza informatica 231,Assistenza informatica,Sud
+F232,Partner Pulizie 232,Pulizie,Sud
+F233,Partner Pulizie 233,Pulizie,Nord-Ovest
+F234,Partner Assistenza informatica 234,Assistenza informatica,Nord-Est
+F235,Partner Tutoring 235,Tutoring,Nord-Est
+F236,Partner Pulizie 236,Pulizie,Centro
+F237,Partner Manutenzione 237,Manutenzione,Nord-Ovest
+F238,Partner Tutoring 238,Tutoring,Centro
+F239,Partner Assistenza informatica 239,Assistenza informatica,Nord-Est
+F240,Partner Pulizie 240,Pulizie,Isole
+F241,Partner Pulizie 241,Pulizie,Nord-Ovest
+F242,Partner Logistica 242,Logistica,Sud
+F243,Partner Benessere 243,Benessere,Nord-Est
+F244,Partner Pulizie 244,Pulizie,Nord-Est
+F245,Partner Manutenzione 245,Manutenzione,Nord-Ovest
+F246,Partner Assistenza informatica 246,Assistenza informatica,Nord-Ovest
+F247,Partner Assistenza informatica 247,Assistenza informatica,Centro
+F248,Partner Manutenzione 248,Manutenzione,Nord-Est
+F249,Partner Benessere 249,Benessere,Nord-Est
+F250,Partner Assistenza informatica 250,Assistenza informatica,Nord-Ovest
+F251,Partner Manutenzione 251,Manutenzione,Nord-Est
+F252,Partner Manutenzione 252,Manutenzione,Centro
+F253,Partner Manutenzione 253,Manutenzione,Nord-Est
+F254,Partner Logistica 254,Logistica,Nord-Ovest
+F255,Partner Logistica 255,Logistica,Nord-Est
+F256,Partner Tutoring 256,Tutoring,Nord-Est
+F257,Partner Manutenzione 257,Manutenzione,Nord-Ovest
+F258,Partner Manutenzione 258,Manutenzione,Nord-Est
+F259,Partner Pulizie 259,Pulizie,Sud
+F260,Partner Benessere 260,Benessere,Nord-Ovest
+F261,Partner Benessere 261,Benessere,Nord-Ovest
+F262,Partner Tutoring 262,Tutoring,Centro
+F263,Partner Pulizie 263,Pulizie,Sud
+F264,Partner Manutenzione 264,Manutenzione,Isole
+F265,Partner Tutoring 265,Tutoring,Nord-Ovest
+F266,Partner Pulizie 266,Pulizie,Nord-Ovest
+F267,Partner Pulizie 267,Pulizie,Nord-Ovest
+F268,Partner Benessere 268,Benessere,Nord-Ovest
+F269,Partner Logistica 269,Logistica,Centro
+F270,Partner Assistenza informatica 270,Assistenza informatica,Centro
+F271,Partner Assistenza informatica 271,Assistenza informatica,Centro
+F272,Partner Logistica 272,Logistica,Centro
+F273,Partner Logistica 273,Logistica,Nord-Est
+F274,Partner Logistica 274,Logistica,Nord-Est
+F275,Partner Manutenzione 275,Manutenzione,Nord-Est
+F276,Partner Tutoring 276,Tutoring,Sud
+F277,Partner Assistenza informatica 277,Assistenza informatica,Nord-Est
+F278,Partner Pulizie 278,Pulizie,Nord-Est
+F279,Partner Pulizie 279,Pulizie,Nord-Est
+F280,Partner Manutenzione 280,Manutenzione,Centro
+F281,Partner Logistica 281,Logistica,Nord-Ovest
+F282,Partner Assistenza informatica 282,Assistenza informatica,Nord-Est
+F283,Partner Assistenza informatica 283,Assistenza informatica,Isole
+F284,Partner Benessere 284,Benessere,Nord-Ovest
+F285,Partner Logistica 285,Logistica,Centro
+F286,Partner Pulizie 286,Pulizie,Centro
+F287,Partner Assistenza informatica 287,Assistenza informatica,Isole
+F288,Partner Assistenza informatica 288,Assistenza informatica,Sud
+F289,Partner Benessere 289,Benessere,Isole
+F290,Partner Pulizie 290,Pulizie,Centro
+F291,Partner Pulizie 291,Pulizie,Centro
+F292,Partner Logistica 292,Logistica,Centro
+F293,Partner Tutoring 293,Tutoring,Nord-Est
+F294,Partner Logistica 294,Logistica,Nord-Est
+F295,Partner Benessere 295,Benessere,Centro
+F296,Partner Pulizie 296,Pulizie,Centro
+F297,Partner Manutenzione 297,Manutenzione,Nord-Est
+F298,Partner Assistenza informatica 298,Assistenza informatica,Nord-Est
+F299,Partner Manutenzione 299,Manutenzione,Sud
+F300,Partner Logistica 300,Logistica,Centro
+F301,Partner Pulizie 301,Pulizie,Nord-Ovest
+F302,Partner Tutoring 302,Tutoring,Sud
+F303,Partner Manutenzione 303,Manutenzione,Centro
+F304,Partner Tutoring 304,Tutoring,Nord-Ovest
+F305,Partner Tutoring 305,Tutoring,Nord-Ovest
+F306,Partner Assistenza informatica 306,Assistenza informatica,Centro
+F307,Partner Manutenzione 307,Manutenzione,Nord-Ovest
+F308,Partner Tutoring 308,Tutoring,Isole
+F309,Partner Logistica 309,Logistica,Sud
+F310,Partner Pulizie 310,Pulizie,Centro
+F311,Partner Assistenza informatica 311,Assistenza informatica,Nord-Ovest
+F312,Partner Manutenzione 312,Manutenzione,Isole
+F313,Partner Manutenzione 313,Manutenzione,Sud
+F314,Partner Pulizie 314,Pulizie,Isole
+F315,Partner Pulizie 315,Pulizie,Nord-Est
+F316,Partner Benessere 316,Benessere,Centro
+F317,Partner Assistenza informatica 317,Assistenza informatica,Centro
+F318,Partner Assistenza informatica 318,Assistenza informatica,Centro
+F319,Partner Logistica 319,Logistica,Centro
+F320,Partner Assistenza informatica 320,Assistenza informatica,Nord-Ovest
